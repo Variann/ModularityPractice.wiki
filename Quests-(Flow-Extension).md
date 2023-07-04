@@ -12,8 +12,8 @@ right now (June 2023) Flow is not very clear on how networking is
 supposed to work or how it is supposed to be handled.
 
  The components that build a quest are the following:
-1. The quest itself
-  - Quests can be failed.
+* ### The quest itself
+  * Quests can be failed.
 
 
  - Quests can have requirements.
