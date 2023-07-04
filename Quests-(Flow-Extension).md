@@ -38,7 +38,7 @@ supposed to work or how it is supposed to be handled.
 
  Quests, tasks and chains are NOT designed to have multiple copies of
  each object being progressed by the player at the same time.
- They are all designed to be single objects
+ They are all designed to be single objects.
 
  Quests are designed to be inside their own flow graph, especially those
  that can be repeated, but is not required.
