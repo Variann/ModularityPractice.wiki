@@ -13,21 +13,18 @@ supposed to work or how it is supposed to be handled.
 
  The components that build a quest are the following:
 
-* ### The quest itself
+* The quest itself
   * Quests can be failed.
+  * Quests can have requirements.
+  * Quests can be repeated.
+  * Quests can have a time limit.
+  * The task to complete the quest
+  * Some tasks can be optional. Technically all tasks can be optional, it is up to your system to call "Complete Quest" if you make every task optional.
+  * Tasks can be failed.
+  * Tasks can be dynamically added or removed from a quest.
+  * Tasks can be reset and repeated.
+  * Tasks can have a time limit.
 
-
- - Quests can have requirements.
- - Quests can be repeated.
- - Quests can have a time limit.
- 2. The task to complete the quest
- - Some tasks can be optional. Technically all tasks can be optional,
- it is up to your system to call "Complete Quest" if you make every
- task optional.
- - Tasks can be failed.
- - Tasks can be dynamically added or removed from a quest.
- - Tasks can be reset and repeated.
- - Tasks can have a time limit.
  3. (Optional) Link the quest to a quest chain.
  4. (Optional) A reward or punishment to grant to the player.
  - Rewards or punishments can be dynamically added or removed.
