@@ -3,3 +3,10 @@ Dialogue is only handled through dialogue nodes inside of flow graphs, but there
 A common tool utilized in dialogue systems are conditions and events. Events are easy as you have the output pins for each dialogue option, conditions are a little bit more complicated.
 
 * Conditions are instanced UObjects, allowing you to modify variables per-node, and allows for multiple classes so you can have multiple conditions.
+
+# Design parameters
+The system is designed to be pretty simple. For now, the example project is mimicking the style of Monster Prom and Hades, but long-term I want it to be as complex as the dialogue you can find in Witcher 3 and Cyberpunk 2077.
+
+The following is not currently supported:
+1. Saving and loading mid-dialogue sequence.
+2. Interacting with a level sequence.
