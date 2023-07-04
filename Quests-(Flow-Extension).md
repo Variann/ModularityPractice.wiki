@@ -1,8 +1,6 @@
 ## Concept
 The quest system lives in a component that can technically live anywhere, but is meant to live on the player controller, as it is common to have quests follow the player no matter what actor they are possessing. This almost became a game instance subsystem, but with plans of multiplayer support, it made more sense to have the system live on a actor component.
 
--- Quest system
-
 The quest system has the following requirements:
 1. Serialization
 2. Reusable components to create complex and consistent game behavior.
@@ -14,8 +12,7 @@ right now (June 2023) Flow is not very clear on how networking is
 supposed to work or how it is supposed to be handled.
 
  The components that build a quest are the following:
- 1. The quest itself
-
+ * The quest itself
   * Quests can be failed.
 
 
