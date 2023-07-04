@@ -13,7 +13,7 @@ supposed to work or how it is supposed to be handled.
 
  The components that build a quest are the following:
  1. The quest itself
- - Quests can be failed.
+** Quests can be failed.
  - Quests can have requirements.
  - Quests can be repeated.
  - Quests can have a time limit.
