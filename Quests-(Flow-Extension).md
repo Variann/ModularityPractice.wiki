@@ -1,7 +1,7 @@
 ## Concept
 The quest system lives in a component that can technically live anywhere, but is meant to live on the player controller, as it is common to have quests follow the player no matter what actor they are possessing. This almost became a game instance subsystem, but with plans of multiplayer support, it made more sense to have the system live on a actor component.
 
-	- Quest system
+- Quest system
 
 The quest system has the following requirements:
 1. Serialization
