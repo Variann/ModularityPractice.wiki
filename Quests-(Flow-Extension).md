@@ -42,18 +42,3 @@ supposed to work or how it is supposed to be handled.
 
  Quests are designed to be inside their own flow graph, especially those
  that can be repeated, but is not required.
- 
- ---
-
- The logic flow is designed to all go through the component, so everything
- is easily callable from practically anywhere.
-
- For world traversal, all quest data is stored in a easily modifiable struct
- which can be stored in the game instance and then restored once the player
- has moved levels.
-
- This system is meant to live as much as possible inside of C++, but can
- have blueprint children. It is still advised to store all variables and
- functions in C++ and then create a way for Blueprint to work with your
- C++ data.
- It is also meant to live on the player controller
