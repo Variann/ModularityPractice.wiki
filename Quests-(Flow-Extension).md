@@ -26,9 +26,9 @@ supposed to work or how it is supposed to be handled.
   * Tasks can be reset and repeated.
   * Tasks can have a time limit.
 
- 3. (Optional) Link the quest to a quest chain.
- 4. (Optional) A reward or punishment to grant to the player.
- - Rewards or punishments can be dynamically added or removed.
+* (Optional) Link the quest to a quest chain.
+* (Optional) A reward or punishment to grant to the player.
+  * Rewards or punishments can be dynamically added or removed.
 
  Quests, tasks and chains are NOT designed to have multiple copies of
  each object being progressed by the player at the same time.
