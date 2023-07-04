@@ -26,6 +26,12 @@ supposed to work or how it is supposed to be handled.
   * Tasks can be reset and repeated.
   * Tasks can have a time limit.
 
+* The component
+  * All functions and data is designed to live inside the component.
+
+* Flow nodes
+  * Quests and tasks are meant to be designed inside of the quest node, then if you need to listen or progress a task, you use the appropriate nodes. You can look inside these nodes to see how they interact with the quest system.
+
 * (Optional) Link the quest to a quest chain.
 * (Optional) A reward or punishment to grant to the player.
   * Rewards or punishments can be dynamically added or removed.
