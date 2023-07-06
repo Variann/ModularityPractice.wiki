@@ -1,0 +1,1 @@
+This is a simple game instance subsystem, it's designed for single player, but the concept shouldn't be too hard to adapt to multiplayer.
