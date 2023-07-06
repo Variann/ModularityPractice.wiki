@@ -23,7 +23,7 @@ supposed to work or how it is supposed to be handled.
   * Some tasks can be optional. Technically all tasks can be optional, it is up to your system to call "Complete Quest" if you make every task optional.
   * Tasks can be failed.
   * Tasks can be dynamically added or removed from a quest.
-    * Test
+    * It's not suggested to add tasks to a quest, as that complicates the design process. You should instead create all the tasks inside the quest, but have them be disabled or hidden in some way until you want to "add" them to the quest.
   * Tasks can be reset and repeated.
   * Tasks can have a time limit.
 
