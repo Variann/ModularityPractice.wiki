@@ -1,4 +1,5 @@
-A simple game instance subsystem which keeps track of a players experience with a certain entity, such as a character or faction.
+A simple game instance subsystem which keeps track of a players experience with a certain entity, such as a character or faction, similar to World Of Warcraft's Reputation system.
+This can also track the status and what each level means, so level 1-5 could be Honored and 6-10 could be Exalted.
 
 Technically this can be repurposed for a player leveling system, the only caveat is the naming scheme for everything doesn't make sense for a leveling system.
 For some projects, it might make more sense to convert the subsystem into an actor component.
