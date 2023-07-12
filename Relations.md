@@ -7,3 +7,6 @@ For some projects, it might make more sense to convert the subsystem into an act
 Experience, levels and statuses are dictated inside data assets, with the subsystem keeping track of the data and providing the functions.
 
 The entire system is multithreaded and uses soft references. This plugin is one of my practice-grounds for multithreading (Even though this system is simple enough that it doesn't really need it).
+
+## Technical
+- Experience is cumulative, it does not reset when a player reaches a new level.
