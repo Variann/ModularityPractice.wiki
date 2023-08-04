@@ -18,3 +18,6 @@ Widgets participating in this system don't need to use the I_WidgetCommunication
 - Set up the `Get/Set Widget Layer Data` functions.
 - The state settings are completely optional, meant to bring similar functionality from CommonUI.
 - Setup the `Hide Cursor` and `Allow Multiple Instances` functions for how you want the widget to behave.
+
+# Notes:
+- The entire system lives in C++, there's no blueprint level access to this system.
