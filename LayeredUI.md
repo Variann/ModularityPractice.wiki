@@ -6,3 +6,15 @@ This can drastically reduce those moments where  you're adding widgets to the sc
 It also attempts to bring some of the CommonUI design concepts to normal widgets via an interface, for example the Activate/Deactivate states.
 
 Due to how the layering system works, widgets are rarely hard referenced across classes, other classes can also remove widgets from specific layers without referencing the class. Drastically reducing the amount of hard references through out your project.
+
+# How to use
+Much like the other systems in this repo, it uses a subsystem. This one is a local player subsystem, so it is wiped and reset each time the player changes player controllers, which is conveniently also the time you want to wipe all references to widgets.
+
+Go into your project settings -> Game -> LayeredUI Settings and configure your `Layer Map`. It does not matter the order in the array, what matters is the number, which is your ZOrder.
+
+The system uses two functions, `Add Widget To Layer` (There is also an async version available) and `Remove Widget From Layer`.
+
+Widgets participating in this system don't need to use the I_WidgetCommunication interface, but is recommended.
+- Set up the `Get/Set Widget Layer Data` functions.
+- The state settings are completely optional, meant to bring similar functionality from CommonUI.
+- Setup the `Hide Cursor` and `Allow Multiple Instances` functions for how you want the widget to behave.
