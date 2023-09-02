@@ -17,7 +17,7 @@ The goal is to bring something similar to the Significance Manager plugin, which
 When you start tracking, a timer is started going off at the interval you've set, then on another thread it'll ask what the actor "thinks" it's importance is. This is asked through I_PerformanceDirector->EvaluateImportance.
 If it's importance has changed from its old importance, it'll receive an update from I_PerformanceDirector->ImportanceUpdated.
 
-The important part is that importance update. You will only gain performance if you are disabling enough things to actually save on performance, such as disabling tick, physics, collision, shadows, etc.
+The important part is that importance update. You will only gain performance if you are disabling enough things to outweigh the tracking and update cost (Which is very minimal), this could mean disabling tick, physics, collision, shadows, etc.
 The only game thread overhead you will get while using the BackgroundThread setting is the timer the component is using. That's it. Sure, there is a little bit of a cost to create the async task, potentially waking up a thread and so forth, but in general this will greatly help manage performance and alleviate stress off of the game thread and render thread (depending if you update visuals).
 
 Common ways to evaluate importance is by checking if the actor has recently been rendered or how far away the actor is from the player character.
