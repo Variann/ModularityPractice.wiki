@@ -26,3 +26,4 @@ Multithreading is a tedious and annoying task, which leads to many developers no
 
 # Notes
 - If you over-use the system (As in, too many actors with extremely short timers) you can overload the amount of threads available and the AsyncTask will start moving some of the tasks onto the game thread.
+- This system will keep improving into the future as the average CPU has more threads and are getting faster.
