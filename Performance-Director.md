@@ -23,3 +23,6 @@ The only game thread overhead you will get while using the BackgroundThread sett
 Common ways to evaluate importance is by checking if the actor has recently been rendered or how far away the actor is from the player character.
 
 Multithreading is a tedious and annoying task, which leads to many developers not doing any multithreading for their project. This system does help alleviate that since it brings such a simple interface to do light multithreading and removing work from the game thread.
+
+# Notes
+- If you over-use the system (As in, too many actors with extremely short timers) you can overload the amount of threads available and the AsyncTask will start moving some of the tasks onto the game thread.
