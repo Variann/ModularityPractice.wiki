@@ -21,3 +21,5 @@ The important part is that importance update. You will only gain performance if 
 The only game thread overhead you will get while using the BackgroundThread setting is the timer the component is using. That's it. Sure, there is a little bit of a cost to create the async task, potentially waking up a thread and so forth, but in general this will greatly help manage performance and alleviate stress off of the game thread and render thread (depending if you update visuals).
 
 Common ways to evaluate importance is by checking if the actor has recently been rendered or how far away the actor is from the player character.
+
+Multithreading is a tedious and annoying task, which leads to many developers not doing any multithreading for their project. This system does help alleviate that since it brings such a simple interface to do light multithreading and removing work from the game thread.
