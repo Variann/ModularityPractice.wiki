@@ -41,7 +41,7 @@ supposed to work or how it is supposed to be handled.
  each object being progressed by the player at the same time.
  They are all designed to be single objects.
 
- Quests are designed to be inside their own flow graph, then used as sub graphs, especially those that can be repeated, but is not required.
+ Quests are designed to be inside their own flow graph, then used as sub graphs, especially those that can be repeated, but is not required. All you need is a reference to the quest data asset.
 
 ## How to install
 1. Add the QuestManager component to your actor or controller.
