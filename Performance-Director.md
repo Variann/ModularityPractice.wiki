@@ -14,15 +14,15 @@ This plugin shares a lot of similar concepts and terminology as the Significance
 
 # How will it improve performance?
 The goal is to bring something similar to the Significance Manager plugin, which is used in many games, including Fortnite.
-When you start tracking, a timer is started going off at the interval you've set, then on another thread it'll ask what the actor "thinks" it's importance is. This is asked through I_PerformanceDirector->EvaluateImportance.
+When you start tracking, a timer goes off at the interval you've set, then on another thread it'll ask what the actor "thinks" it's importance is through I_PerformanceDirector->EvaluateImportance.
 If it's importance has changed from its old importance, it'll receive an update from I_PerformanceDirector->ImportanceUpdated.
 
-The important part is that importance update. You will only gain performance if you are disabling enough things to outweigh the tracking and update cost (Which is very minimal), this could mean disabling tick, physics, collision, shadows, etc.
-The only game thread overhead you will get while using the BackgroundThread setting is the timer the component is using. That's it. Sure, there is a little bit of a cost to create the async task, potentially waking up a thread and so forth, but in general this will greatly help manage performance and alleviate stress off of the game thread and render thread (depending if you update visuals).
+You will only gain performance if you are disabling enough things to outweigh the tracking and update cost (Which is very minimal), this could mean disabling tick, physics, collision, shadows, etc.
+The only game thread overhead you will get while using the BackgroundThread setting is the timer the component is using. There is a tiny cost on the game thread, but in general this will greatly help manage performance and alleviate stress off of the game thread and render thread (depending if you update visuals).
 
-Common ways to evaluate importance is by checking if the actor has recently been rendered or how far away the actor is from the player character.
+Common ways to evaluate importance is by checking if the actor has recently been rendered, if the actor is behind the player or how far away the actor is from the player.
 
-Multithreading is a tedious and annoying task, which leads to many developers not doing any multithreading for their project. This system does help alleviate that since it brings such a simple interface to do light multithreading and removing work from the game thread.
+Multithreading is a tedious task, which leads to many developers not doing any multithreading for their project. This system helps alleviate that by bringing such a simple interface to do light multithreading and removing work from the game thread.
 
 # Notes
 - If you over-use the system (As in, too many actors with extremely short timers) you can overload the amount of threads available and the AsyncTask will start moving some of the tasks onto the game thread.
