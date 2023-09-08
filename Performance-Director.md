@@ -25,5 +25,5 @@ Common ways to evaluate importance is by checking if the actor has recently been
 Multithreading is a tedious task, which leads to many developers not doing any multithreading for their project. This system helps alleviate that by bringing such a simple interface to do light multithreading and removing work from the game thread.
 
 # Notes
-- If you over-use the system (As in, too many actors with extremely short timers) you can overload the amount of threads available and the AsyncTask will start moving some of the tasks onto the game thread.
+- If you over-use the system (As in, too many actors with extremely short timers) you can overload the amount of threads available and the AsyncTask will start moving some of the tasks onto the game thread. In general, your code should take less time to execute than the timer interval is going off. So if your code takes 1.2 MS to complete, but the timer is going off every 1 MS, you will overload the system.
 - This system will keep improving into the future as the average CPU has more threads and are getting faster.
