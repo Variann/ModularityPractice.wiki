@@ -27,4 +27,4 @@ Multithreading is a tedious task, which leads to many developers not doing any m
 # Notes
 - If you over-use the system (As in, too many actors with extremely short timers) you can overload the amount of threads available and the AsyncTask will start lagging your game thread. In general, your code should take less time to execute than the timer interval is going off. So if your code takes 1.2 MS to complete, but the timer is going off every 1 MS, you will overload the system.
 - This system will keep improving into the future as the average CPU has more threads and are getting faster.
-- I will not be implementing tick based timer as from my testing, there was never a scenario where any timer below 0.030 made sense.
+- If the timer is set to 0, then it'll run on tick, but keep in mind that multithreading on tick "does" work for some time, but you will start randomly crashing. This is why when tick is enabled, the importance evaluation is ran on the game thread.
