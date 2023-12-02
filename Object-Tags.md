@@ -1,5 +1,9 @@
 A simple subsystem that allows you to add a tag to any object. This includes actors, widgets, even textures! (Though I don't know why you would add tags to textures... But you can!)
 
-You can add/remove tags through the regular `AddTagsToObject` or `RemoveTagsFromObject` function. But you can also use `TagRelationship`'s to create tags that are incompatible with each other. Such as a `Alive` tag automatically being removed if a `Dead` tag is applied.
+You can add/remove tags through the regular `AddTagsToObject` or `RemoveTagsFromObject` function. 
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/3f411b1c-cb95-43ac-b5ec-d9808130bda9)
+
+
+You can also use `TagRelationship`'s to create tags that are incompatible with each other. Such as a `Alive` tag automatically being removed if a `Dead` tag is applied.
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/17a1f573-b64e-4623-86bb-db82cfd8578d)
