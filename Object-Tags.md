@@ -7,3 +7,5 @@ You can add/remove tags through the regular `AddTagsToObject` or `RemoveTagsFrom
 You can also use `TagRelationship`'s to create tags that are incompatible with each other. Such as a `Alive` tag automatically being removed if a `Dead` tag is applied.
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/17a1f573-b64e-4623-86bb-db82cfd8578d)
+
+The system also comes with a `Listener` system, which allows other objects to trigger gameplay logic when another objects tags are updated.
