@@ -17,7 +17,7 @@ The system uses two functions, `Add Widget To Layer` (There is also an async ver
 Widgets participating in this system don't need to use the I_WidgetCommunication interface, but is recommended.
 - Set up the `Get/Set Widget Layer Data` functions.
 - The state settings are completely optional, meant to bring similar functionality from CommonUI.
-- Setup the `Hide Cursor` and `Allow Multiple Instances` functions for how you want the widget to behave.
+- `Allow Multiple Instances` can prevent a widget from being added multiple times to the screen, even on different layers.
 
 ## Slots
 Whenever you add a widget to a layer, it will first check if a "slot" is using that tag.
