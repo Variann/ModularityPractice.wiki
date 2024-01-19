@@ -21,8 +21,11 @@ Widgets participating in this system don't need to use the I_WidgetCommunication
 
 ## Slots
 Whenever you add a widget to a layer, it will first check if a "slot" is using that tag.
+
+In this example, a Overlay has been registered for the UI.Layer.Timeline layer and a CommonUI stack has been registered for UI.Layer.Settings, which means whenever we add these two widgets, they will be added as children to those slots.
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/84e162ee-2edf-4e26-945f-a3c9a1e9e8df)
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/3ff2d143-f9ef-4728-8933-eb19c0edbb62)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/7ee60259-a5e6-4b7b-9c02-eeb2c6597ac2)
 
 
 # Notes:
