@@ -19,5 +19,11 @@ Widgets participating in this system don't need to use the I_WidgetCommunication
 - The state settings are completely optional, meant to bring similar functionality from CommonUI.
 - Setup the `Hide Cursor` and `Allow Multiple Instances` functions for how you want the widget to behave.
 
+## Slots
+Whenever you add a widget to a layer, it will first check if a "slot" is using that tag.
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/84e162ee-2edf-4e26-945f-a3c9a1e9e8df)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/3ff2d143-f9ef-4728-8933-eb19c0edbb62)
+
+
 # Notes:
-- The entire system lives in C++, there's no blueprint level access to this system.
+- The entire system lives in C++, there's no blueprint classes for this system, but the subsystems functions are accessible in Blueprints.
