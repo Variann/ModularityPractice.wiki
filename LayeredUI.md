@@ -14,9 +14,7 @@ Go into your project settings -> Game -> LayeredUI Settings and configure your `
 
 The system uses two functions, `Add Widget To Layer` (There is also an async version available) and `Remove Widget From Layer`.
 
-Widgets participating in this system don't need to use the I_WidgetCommunication interface, but is recommended.
-- Set up the `Get/Set Widget Layer Data` functions.
-- The state settings are completely optional, meant to bring similar functionality from CommonUI.
+Widgets participating in this system can use the optional I_WidgetCommunication interface, which only has one function but can be extended.
 - `Allow Multiple Instances` can prevent a widget from being added multiple times to the screen, even on different layers.
 
 ## Slots
