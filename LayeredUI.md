@@ -30,3 +30,4 @@ In this example, a Overlay has been registered for the `UI.Layer.Timeline` layer
 
 # Notes:
 - The entire system lives in C++, there's no blueprint classes for this system, but the subsystems functions are accessible in Blueprints.
+- `Get/Set Widget Layer Data` might get deprecated, the system used to rely on the struct to remove a widget from a layer but it does not need it anymore, removing any necessity for these two functions.
