@@ -10,6 +10,8 @@ O_TagMetadata: The object that is added to the tags Metadata array to grant the 
 Example:
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/a279f60e-5d63-4df4-908b-75490d9fa006)
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/1775c55d-2962-491c-972a-246a6d3d4126)
+
+Example to retrieve the metadata:
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/85ec9cc8-5d93-416e-9bed-af300a606da5)
 
 
