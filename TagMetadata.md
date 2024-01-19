@@ -11,6 +11,10 @@ Example:
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/a279f60e-5d63-4df4-908b-75490d9fa006)
 
+The system comes with three functions to retrieve the metadata:
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/f97a97d1-5ccc-43d5-a1a3-c0b931756be3)
+
+
 Example to retrieve the metadata:
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/85ec9cc8-5d93-416e-9bed-af300a606da5)
 
