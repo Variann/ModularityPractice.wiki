@@ -19,3 +19,6 @@ Example to retrieve the metadata:
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/85ec9cc8-5d93-416e-9bed-af300a606da5)
 
 
+## Notes
+- All of the collections are hard referenced by the config, meaning they are loaded at all times. Be very mindful of what assets you are referencing and always use a soft reference.
+- This system is meant for fixed variables, modifying any variables on the metadata objects is not recommended.
