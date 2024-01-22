@@ -52,5 +52,7 @@ It's now up to your code to retrieve the actor or controller to use the interfac
 
 # Flow interaction
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/cedcfa3b-1fd1-4354-a043-6230710cb6c3)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/a0c26f72-030a-451d-883c-e764bebdf1d5)
+
 
 The StartQuest node will display the title and all tasks and required progress from the quest asset. There are then other nodes that will progress, listen to, or retrieve the current state of a quest or task.
