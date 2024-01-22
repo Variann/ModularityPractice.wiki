@@ -10,3 +10,5 @@ The system is designed to be pretty simple. For now, the example project is mimi
 The following is not currently supported:
 1. Saving and loading mid-dialogue sequence.
 2. Interacting with a level sequence.
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/aa7323e6-af56-47c8-bce6-689ea857a2e2)
