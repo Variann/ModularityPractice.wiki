@@ -14,3 +14,5 @@ The following is not currently supported:
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/aa7323e6-af56-47c8-bce6-689ea857a2e2)
 
 Here is a much more complex implementation with some things customized. I have also utilized EditorScriptingTools to add the in-game UMG widget to the details panel to see a preview of how the dialogue text box and the buttons will look like in-game, all while inside the editor.
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/070857e6-7c8e-4f1a-98cb-1aab0ee58145)
