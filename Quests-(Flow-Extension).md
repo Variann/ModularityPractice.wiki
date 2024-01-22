@@ -56,3 +56,11 @@ It's now up to your code to retrieve the actor or controller to use the interfac
 
 
 The StartQuest node will display the title and all tasks and required progress from the quest asset. There are then other nodes that will progress, listen to, or retrieve the current state of a quest or task.
+
+# Base Classes
+- QM_CoreQuestManager - Blueprint Actor component that handles and stores all quests.
+- DA_Quest - The asset that defines your quest and its tasks, requirements, fail conditions, rewards and other data.
+- FN_AddTaskToQuest - Not recommended to use, your quests should not have dynamic tasks as it just complicates QA.
+- FN_ListenToTask - Listens to a quest tasks progress.
+- FN_ProgressTask - Progresses a task by a set amount.
+- FN_Quest - The quest node. This is customized to show the quest title and its tasks inside the node.
