@@ -10,3 +10,6 @@ You can also use `TagRelationship`'s to create tags that are incompatible with e
 
 - The system also comes with a `Listener` system, which allows other objects to trigger gameplay logic when another objects tags are updated.
 - There is a `TagHistory` system meant for development and aid debugging to help identify who added/removed tags for itself or another object.
+
+## Base Classes
+- O_TagRelationship - Relationship class to associate a relationship between a tag and other tags.
