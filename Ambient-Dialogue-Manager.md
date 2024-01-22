@@ -7,8 +7,6 @@ Both a subsystem and actor component which communicate with each other to help m
 The component manages loading and defining dialogue options.
 The subsystem manages how many dialogues can be spoken, ensuring higher priority dialogues are occurring over lower priority dialogues
 
-## Classes
-- AC_DialogueController - does not need children.
+## Base Classes
 - DA_AmbientDialogue - Data asset to extend your dialogue sound files. This is the primary class you'll be making children of.
-- DialogueManager_SubSystem - Subsystem for managing the dialogue.
 - O_AmbientDialogueRequirement - Object to add requirements to your dialogue to trigger, used by DA_AmbientDialogue
