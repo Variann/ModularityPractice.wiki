@@ -22,3 +22,7 @@ Example to retrieve the metadata:
 ## Notes
 - All of the collections are hard referenced by the config, meaning they are loaded at all times. Be very mindful of what assets you are referencing and always use a soft reference.
 - This system is meant for fixed variables, modifying any variables on the metadata objects is not recommended.
+
+## Base Classes
+- O_TagMetadata - The metadata object that will host your custom data.
+- O_TagMetadataCollection - The collection that hosts the metadata objects and associates them with a tag.
