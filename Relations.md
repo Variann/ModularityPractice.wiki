@@ -5,3 +5,6 @@ Technically this can be repurposed for a player leveling system, the only caveat
 For some projects, it might make more sense to convert the subsystem into an actor component.
 
 Experience, levels and statuses are dictated inside data assets, with the subsystem keeping track of the data and providing the functions.
+
+## Base Classes
+- DA_RelationshipData - Defines your entity, their name and so forth.
