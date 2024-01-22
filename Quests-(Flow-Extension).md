@@ -43,9 +43,14 @@ supposed to work or how it is supposed to be handled.
 
  Quests are designed to be inside their own flow graph, then used as sub graphs, especially those that can be repeated, but is not required. All you need is a reference to the quest data asset.
 
-## How to install
+## How to use
 1. Add the QuestManager component to your actor or controller.
 2. Add the I_FlowQuest interface to the same class the quest manager lives on.
 3. Override the GetQuestComponent function and pass in the quest manager component.
 
 It's now up to your code to retrieve the actor or controller to use the interface function. From there, you can start using the component.
+
+# Flow interaction
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/cedcfa3b-1fd1-4354-a043-6230710cb6c3)
+
+The StartQuest node will display the title and all tasks and required progress from the quest asset. There are then other nodes that will progress, listen to, or retrieve the current state of a quest or task.
