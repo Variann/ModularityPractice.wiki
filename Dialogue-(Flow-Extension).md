@@ -16,3 +16,8 @@ The following is not currently supported:
 Here is a much more complex implementation with some things customized. I have also utilized EditorScriptingTools to add the in-game UMG widget to the details panel to see a preview of how the dialogue text box and the buttons will look like in-game, all while inside the editor.
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/070857e6-7c8e-4f1a-98cb-1aab0ee58145)
+
+# Base Classes
+- DA_DialogueCharacter - Contains all data revolving a character. This is meant to be modified for your project.
+- FN_DialogueBase - The base node for dialogue boxes. This node is customized to have the output pins automatically populate with the dialogue options.
+- O_DialogueConditionBase - Object that handles the conditions for a dialogue option to appear.
