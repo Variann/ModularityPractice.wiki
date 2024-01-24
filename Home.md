@@ -9,3 +9,4 @@ This also makes it simpler for people only working in blueprints to modify the b
 
 ## Example Project
 - Pressing 1 will execute `ImGui.ToggleInput` console command, or you can type it out yourself. This will allow you to interact with the top bar menu that will show some of the ImGui tools I've made for some of the systems, primarily the `Quest` system and `PerformanceDirector`
+- Most of the systems start at either `BP_ThirdPersonCharacter` or `PC_BasicController` (Both are blueprints, you can use Ctrl + P to bring up the search menu).
