@@ -25,10 +25,5 @@ In this example, a Overlay has been registered for the `UI.Layer.Timeline` layer
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/3ff2d143-f9ef-4728-8933-eb19c0edbb62)
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/7ee60259-a5e6-4b7b-9c02-eeb2c6597ac2)
 
-
-# Notes:
-- The entire system lives in C++, there's no blueprint classes for this system, but the subsystems functions are accessible in Blueprints.
-- `Get/Set Widget Layer Data` might get deprecated, the system used to rely on the struct to remove a widget from a layer but it does not need it anymore, removing any necessity for these two functions.
-
 ## Base Classes
 - W_UI_Manager - An optional UI manager widget with a similar goal to Lyra's UI manager to simplify layering.
