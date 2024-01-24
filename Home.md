@@ -6,3 +6,6 @@ I have tried to follow the popular [UE5 Style Guide](https://github.com/Allar/ue
 ## My view on hierarchy
 Blueprints are an amazing tool and many people prefer to stay at a blueprint level. This is why whenever I make a parent file that is meant to have children, I also make a blueprint parent, which then any future blueprints are meant to derive from.
 This also makes it simpler for people only working in blueprints to modify the base behavior of most things. Since I try to stay inside of C++, I rarely touch the blueprint parents.
+
+## Example Project
+- Pressing 1 will execute `ImGui.ToggleInput` console command, or you can type it out yourself. This will allow you to interact with the top bar menu that will show some of the ImGui tools I've made for some of the systems, primarily the `Quest` system and `PerformanceDirector`
