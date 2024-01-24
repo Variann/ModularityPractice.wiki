@@ -23,8 +23,8 @@ The quest system has the following requirements:
   * Tasks can be reset and repeated.
   * Tasks can have a time limit.
 
-* The component
-  * All functions and data is designed to live inside the component.
+* The subsystem
+  * All functions and data is designed to live inside the quest subsystem.
 
 * Flow nodes
   * Quests and tasks are meant to be designed inside of the quest node, then if you need to listen or progress a task, you use the appropriate nodes. You can look inside these nodes to see how they interact with the quest system.
@@ -32,11 +32,6 @@ The quest system has the following requirements:
 * (Optional) Link the quest to a quest chain. (This feature is not yet implemented)
 * (Optional) A reward to grant to the player.
   * Rewards can be dynamically added or removed.
-
-## How to use
-1. Add the `QuestManager` component to your actor or controller. (Controller is recommended)
-2. Add the `I_FlowQuest` interface to the same class the quest manager lives on.
-3. Override the `GetQuestComponent` function and pass in the quest manager component.
 
 It's now up to your code to retrieve the actor or controller to use the interface function. From there, you can start using the component.
 
@@ -48,7 +43,7 @@ It's now up to your code to retrieve the actor or controller to use the interfac
 The `StartQuest` node will display the title and all tasks and required progress from the quest asset. There are other nodes that will progress, listen to, or retrieve the current state of a quest or task.
 
 # Base Classes
-- `QM_CoreQuestManager` - Blueprint Actor component that handles and stores all quests.
+- `QuestSubSystem` - Game instance subsystem that handles and stores all quests.
 - `DA_Quest` - The asset that defines your quest and its tasks, requirements, fail conditions, rewards and other data.
 - `FN_AddTaskToQuest` - Not recommended to use, your quests should not have dynamic tasks as it just complicates QA.
 - `FN_ListenToTask` - Listens to a quest tasks progress.
