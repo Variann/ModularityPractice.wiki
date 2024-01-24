@@ -1,5 +1,5 @@
 ## Design parameters
-The quest system lives in a component that can technically live anywhere, but is meant to live on the player controller, as it is common to have quests follow the player no matter what actor they are possessing.
+The quest system is a game instance subsystem, meant to be interacted with from anywhere, but primarily inside a Flow graph.
 
 The quest system has the following requirements:
 1. Serialization
