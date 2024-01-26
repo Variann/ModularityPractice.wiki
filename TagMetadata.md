@@ -1,4 +1,4 @@
-A simple config system which stores metadata for tags inside "collections.
+A simple config system which stores metadata for tags inside "collections".
 
 O_TagMetadataCollection: This is the class that hosts a collection of metadata
 
