@@ -26,3 +26,5 @@ But it can't automatically handle it the other way around, as in when you activa
 To fix this, you'll want to make a child of `UGameplayAbility` and override `PreActivate` and `EndAbility` and implement this logic:
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/6546da7f-0e06-4e6f-94c3-28b6da939dc8)
+
+Though this won't handle `TagRelationship`'s, you'll have to integrate that yourself or manage the tags in a way to not include tags that might be in a complicated relationship.
