@@ -11,5 +11,12 @@ You can also use `TagRelationship`'s to create tags that are incompatible with e
 - The system also comes with a `Listener` system, which allows other objects to trigger gameplay logic when another objects tags are updated.
 - There is a `TagHistory` system meant for development and aid debugging to help identify who added/removed tags for itself or another object.
 
-## Base Classes
+# Base Classes
 - O_TagRelationship - Relationship class to associate a relationship between a tag and other tags.
+
+# GAS integration
+The plugin already automatically adds any tags you add as a LooseGameplayTag to the target if it is an actor and has a Ability component. But it can't automatically handle it the other way around, as in when you activate/end an ability and it applies/removes a tag off of the component, you might also want it to reflect in the `ObjectTags` subsystem.
+
+To fix this, you'll want to make a child of `UGameplayAbility` and override `PreActivate` and `EndAbility` and implement this logic:
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/6546da7f-0e06-4e6f-94c3-28b6da939dc8)
