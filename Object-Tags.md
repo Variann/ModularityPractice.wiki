@@ -15,7 +15,13 @@ You can also use `TagRelationship`'s to create tags that are incompatible with e
 - O_TagRelationship - Relationship class to associate a relationship between a tag and other tags.
 
 # GAS integration
-The plugin already automatically adds any tags you add as a LooseGameplayTag to the target if it is an actor and has a Ability component. But it can't automatically handle it the other way around, as in when you activate/end an ability and it applies/removes a tag off of the component, you might also want it to reflect in the `ObjectTags` subsystem.
+The plugin already automatically adds any tags you add as a LooseGameplayTag to the target if it is an actor and has a Ability component. This way, whenever you try to activate an ability and it has a `BlockingTag` or `RequiredTags`, then it'll automatically have the tag you added to the actor through the subsystem.
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/77154d42-f39f-433c-bb31-f170808f0e90)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/0c395f5b-ac62-46e1-ba9e-b1bfb0438294)
+
+
+But it can't automatically handle it the other way around, as in when you activate/end an ability and it applies/removes a tag off of the component, you might also want it to reflect in the `ObjectTags` subsystem.
 
 To fix this, you'll want to make a child of `UGameplayAbility` and override `PreActivate` and `EndAbility` and implement this logic:
 
