@@ -5,6 +5,10 @@ O_TagMetadataCollection: This is the class that hosts a collection of metadata
 Example:
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/2986badc-8373-4bcc-aa56-287d139d508a)
 
+To have the system pick up your collection, go into `Project Settings` -> `Plugins` -> `TagMetadata Settings` and add your collection to the array.
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/ae7b0a7a-d891-479d-aeb4-8f02e4972800)
+
+
 O_TagMetadata: The object that is added to the tags Metadata array to grant the tag whatever data you want to add.
 
 Example:
