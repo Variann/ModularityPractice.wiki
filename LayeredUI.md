@@ -10,7 +10,7 @@ Due to how the layering system works, widgets are rarely hard referenced across 
 # How to use
 Much like the other systems in this repo, it uses a subsystem. This one is a local player subsystem, so it is wiped and reset each time the player changes player controllers, which is conveniently also the time you want to wipe all references to widgets.
 
-Go into your project settings -> Game -> LayeredUI Settings and configure your `Layer Map`. It does not matter the order in the array, what matters is the number, which is your ZOrder.
+Go into your `Project settings` -> `Plugins` -> `LayeredUI Settings` and configure your `Layer Map`. It does not matter the order in the array, what matters is the number, which is your ZOrder.
 
 The system uses two functions, `Add Widget To Layer` (There is also an async version available) and `Remove Widget From Layer`.
 
