@@ -12,6 +12,8 @@ Much like the other systems in this repo, it uses a subsystem. This one is a loc
 
 Go into your `Project settings` -> `Plugins` -> `LayeredUI Settings` and configure your `Layer Map`. It does not matter the order in the array, what matters is the number, which is your ZOrder.
 
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/0fe13b7a-0a9c-4bee-a323-bdd22a3a8e7b)
+
 The system uses two functions, `Add Widget To Layer` (There is also an async version available) and `Remove Widget From Layer`.
 
 Widgets participating in this system can use the optional I_WidgetCommunication interface, which only has one function but can be extended.
