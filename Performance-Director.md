@@ -31,4 +31,4 @@ Multithreading is a tedious task, which leads to many developers not doing any m
 - The biggest bottle neck will be the `EvaluateImportance` function, and thus should be highly optimized. I highly recommend you override that function inside C++ and perform your evaluation in there as every ounce of performance will really matter if you want to use this for hundreds of actors.
 
 # ImGui
-I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to the wiki starting page to learn more about activating the debuggers.
+I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to the front wiki page for how to activate the debuggers.
