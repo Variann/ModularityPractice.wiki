@@ -29,3 +29,6 @@ Multithreading is a tedious task, which leads to many developers not doing any m
 - This system will keep improving into the future as the average CPU has more threads and are getting faster.
 - If the timer is set to 0, then it'll run on tick, but keep in mind that multithreading on tick "does" work for some time, but you will start randomly crashing. This is why when tick is enabled, the importance evaluation is ran on the game thread.
 - The biggest bottle neck will be the `EvaluateImportance` function, and thus should be highly optimized. I highly recommend you override that function inside C++ and perform your evaluation in there as every ounce of performance will really matter if you want to use this for hundreds of actors.
+
+# ImGui
+I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to the wiki starting page to learn more about activating the debuggers.
