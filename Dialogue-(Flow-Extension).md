@@ -7,10 +7,6 @@ A common tool utilized in dialogue systems are conditions and events. Events are
 # Design parameters
 The system is designed to be pretty simple. For now, the example project is mimicking the style of Monster Prom and Hades, but long-term I want it to be as complex as the dialogue you can find in Witcher 3 and Cyberpunk 2077.
 
-The following is not currently supported:
-1. Saving and loading mid-dialogue sequence.
-2. Interacting with a level sequence.
-
 Example:
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/aa7323e6-af56-47c8-bce6-689ea857a2e2)
 
