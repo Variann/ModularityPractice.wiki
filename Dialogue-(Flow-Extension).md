@@ -11,6 +11,7 @@ The following is not currently supported:
 1. Saving and loading mid-dialogue sequence.
 2. Interacting with a level sequence.
 
+Example:
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/aa7323e6-af56-47c8-bce6-689ea857a2e2)
 
 Here is a much more complex implementation with some things customized. I have also utilized EditorScriptingTools to add the in-game UMG widget to the details panel to see a preview of how the dialogue text box and the buttons will look like in-game, all while inside the editor.
