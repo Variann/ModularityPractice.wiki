@@ -52,3 +52,6 @@ The `StartQuest` node will display the title and all tasks and required progress
 
 # ImGui
 I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to the front wiki page for how to activate the debuggers.
+
+# Known bugs:
+- The `StartQuest` node might cause crashes when in standalone mode. This crash does not happen in packaged builds.
