@@ -18,3 +18,7 @@ Here is a much more complex implementation with some things customized. I have a
 - DA_DialogueCharacter - Contains all data revolving a character. This is meant to be modified for your project.
 - FN_DialogueBase - The base node for dialogue boxes. This node is customized to have the output pins automatically populate with the dialogue options.
 - O_DialogueConditionBase - Object that handles the conditions for a dialogue option to appear.
+
+# Change log
+## 1.1
+Added `EditorAssistant` support.
