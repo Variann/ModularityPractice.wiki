@@ -31,3 +31,9 @@ Example to retrieve the metadata:
 ## Base Classes
 - `O_TagMetadata` - The metadata object that will host your custom data.
 - `O_TagMetadataCollection` - The collection that hosts the metadata objects and associates them with a tag.
+
+# Change log:
+## 1.1
+- Collections now prevent identical tags.
+- Added editor utility widget.
+- Added `EditorAssistant` support
