@@ -49,6 +49,8 @@ The `StartQuest` node will display the title and all tasks and required progress
 - `FN_ListenToTask` - Listens to a quest tasks progress.
 - `FN_ProgressTask` - Progresses a task by a set amount.
 - `FN_Quest` - The quest node. This is customized to show the quest title and its tasks inside the node.
+- `O_TaskFailConditionBase` - Base class to create fail conditions for tasks.
+- `O_TaskRequirementBase` - Base class to create requirements for a task.
 
 # ImGui
 I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to the front wiki page for how to activate the debuggers.
