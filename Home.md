@@ -12,5 +12,5 @@ This also makes it simpler for people only working in blueprints to modify the b
 - Most of the systems start at either `BP_ThirdPersonCharacter` or `PC_BasicController` (Both are blueprints, you can use Ctrl + P to bring up the search menu).
 - Some plugins, such a the `PerformanceDirector` have their own maps to give an example of their use case.
 
-## Editor Assistant
+## [Editor Assistant](https://github.com/Variann/ModularityPractice/wiki/Editor-Assistant)
 A plugin that is simplifying a lot of plugin development for me is `EditorAssistant`. This will automatically expose the majority of classes in most of the plugins that are meant to have plenty of children into the content browser context menu and allowing any class to have custom thumbnails. This avoids a lot of boring boilerplate code required for each plugin.
