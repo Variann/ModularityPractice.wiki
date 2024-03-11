@@ -1,0 +1,61 @@
+The `EditorAssistant` (EA) is a plugin that extends the editor and provides a few abstract widgets to help create editor utility widgets.
+
+This includes:
+
+- Adding custom entries to the content browser context menu without touching C++. Can also have plugins auto populate this without referencing the plugin by just using custom metadata.
+- Override the thumbnail of assets in the content browser.
+- Dropdown menu in the level editor toolbar for all editor utility widgets.
+- Base widgets to quickly create “Assistant” utility widgets.
+
+# Docs
+
+## Content Browser
+
+The config will automatically try to populate itself when the engine is loaded and will automatically append the name of the plugin at the beginning of the path so everything is put under the same category.
+
+To have the config discover classes, metadata can be added to the UCLASS like so:
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/922f9780-c5b4-496c-807d-f90e8ed813ef)
+
+Available metadata:
+
+- `ContextMenuCategory`: What category should the entry be made inside of.
+- `ContextMenuEntryName`: The name of the entry.
+- `ContentMenuPrefix`: Prefix applied to the name of the asset.
+- `ContextMenuAssetName`: Name to apply to the asset.
+- `ContextMenuPostfix`: Postfix applied to the name of the asset.
+
+This metadata can be added to any plugin without creating a reference to EA. Simply add the metadata and it’ll “just work”.
+
+This is how I am simplifying a lot of my work as a developer by having this plugin automatically add the majority of my other plugin’s classes into the content browser’s context menu, because the traditional way requires so much boilerplate code.
+
+* All classes using the metadata method will also be sorted automatically inside another entry inside of the category you’ve designated it to, labeled with the name of the plugin the class is from.
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/e8ef4cfe-3fce-4abe-8c04-00633ea02188)
+
+## Thumbnail renderer
+
+There are three ways to override the thumbnail:
+
+1. Use the `ThumbnailOverrides` map in the config settings.
+2. For blueprints, the system will look for any `Texture2D` variable with the name “`ThumbnailOverride`” (Advised to use soft reference). This is primarily used for Blueprint programmers.
+3. Use `Property->HasMetaData("ThumbnailOverride"))` to find the `UTexture2D` property to use for the thumbnail. (Advised to use soft reference).
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/462e2683-b837-4d69-9847-124e1db74a42)
+
+The priority for what is chosen is also in the same order as above.
+
+### Bugs:
+
+- Sometimes a thumbnail can get stuck or not reset correctly. Right click it → Asset Actions → Clear Thumbnail to reset it. Sometimes the asset has to be re-saved for it to show.
+- Technically not a bug, but textures can be a very low LOD when first loaded. You will want to open the texture and set the `TextureGroup` to `UI`.
+
+## Editor Utility Widgets
+
+It is becoming quite common practice to have a main “assistant” editor utility widget. These are widgets that are created to host majority of other utility widgets. The plugin comes with a few tools that are often used for these types of tools.
+
+This includes:
+
+- Editor settings so each designer on a team can have the assistant tool behave in ways that they wish.
+- Create a list of buttons and categories them.
+- Out of the box tools that most projects will use.
