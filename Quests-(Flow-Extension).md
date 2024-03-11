@@ -57,3 +57,11 @@ I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to
 
 # Known bugs:
 - The `StartQuest` node might cause crashes when in standalone mode. This crash does not happen in packaged builds.
+
+# Change log
+## 1.1
+- Quest component changed to subsystem.
+- Added Vislog support.
+- Added `EditorAssistant` support.
+- Custom thumbnail for quests added.
+- `FE_CommonData` has been split into two for dialogue and quests.
