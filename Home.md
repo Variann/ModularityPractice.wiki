@@ -13,4 +13,4 @@ This also makes it simpler for people only working in blueprints to modify the b
 - Some plugins, such a the `PerformanceDirector` have their own maps to give an example of their use case.
 
 ## [Editor Assistant](https://github.com/Variann/ModularityPractice/wiki/Editor-Assistant)
-A plugin that is simplifying a lot of plugin development for me is `EditorAssistant`. This will automatically expose the majority of classes in most of the plugins that are meant to have plenty of children into the content browser context menu and allowing any class to have custom thumbnails. This avoids a lot of boring boilerplate code required for each plugin.
+A plugin that is simplifying a lot of plugin development for me is `EditorAssistant`. This will automatically expose the majority of classes in most of the plugins that are meant to have plenty of children into the content browser context menu and allowing any class to have custom thumbnails. This avoids a lot of boring boilerplate code required for each plugin, and allows blueprints to be put into the content browser context menu.
