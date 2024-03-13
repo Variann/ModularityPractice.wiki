@@ -45,10 +45,26 @@ There are three ways to override the thumbnail:
 
 The priority for what is chosen is also in the same order as above.
 
+Example of a variable in a data asset using the metadata.
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/f635b14e-297c-4353-bd8c-77117512657f)
+
+Example of a variable having the ThumbnailOverride and showing that it appears in the content browser context menu entry.
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/23a1b9e9-4741-4a2e-887d-d7326435f399)
+
+
+You can even reference .uasset files from C++ without having the variable be visible in the editor.
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/44e5595a-fcb7-44c4-af3a-864f1f2d420f)
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/8b567134-77e2-41ee-9589-b26f7e878de2)
+
+
 ### Bugs:
 
 - Sometimes a thumbnail can get stuck or not reset correctly. Right click it → Asset Actions → Clear Thumbnail to reset it. Sometimes the asset has to be re-saved for it to show.
 - Technically not a bug, but textures can be a very low LOD when first loaded. You will want to open the texture and set the `TextureGroup` to `UI`.
+- After installing the plugin, the thumbnail might not load until the asset is opened or reloaded. You will want to make any changes to it so you get the little asterisk label and save the asset.
+- Actors with no components are not getting custom thumbnails. For some reason, the engine will fallback to the default thumbnail for actors and never ask any thumbnail renderers whether or not to render custom thumbnails. This is a bug that I can't fix without modifying the engine.
 
 ## Editor Utility Widgets
 
