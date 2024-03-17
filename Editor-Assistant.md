@@ -67,7 +67,6 @@ You can even reference .uasset files from C++ without having the variable be vis
 ### Bugs:
 
 - After installing the plugin, the thumbnail might not load until the asset is opened or reloaded. You will want to make any changes to it so you get the little asterisk label and save the asset.
-- Actors with no components are not getting custom thumbnails. For some reason, the engine will fallback to the default thumbnail for actors and never ask any thumbnail renderers whether or not to render custom thumbnails. This is a bug that I can't fix without modifying the engine.
 - Technically not a bug, but textures can be a very low LOD when first loaded. You will want to open the texture and set the `TextureGroup` to `UI`.
 
 ## Editor Utility Widgets
