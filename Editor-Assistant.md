@@ -36,6 +36,8 @@ This is how I am simplifying a lot of my work as a developer by having this plug
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/e8ef4cfe-3fce-4abe-8c04-00633ea02188)
 
+- This system has had the amazing benefit of helping people get used to naming schemes per project, since this system automatically fills in the prefix and postfix. People spend less time looking up a style guide to find out how to name their asset.
+
 ## Thumbnail renderer
 
 There are three ways to override the thumbnail:
