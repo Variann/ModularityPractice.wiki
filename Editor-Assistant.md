@@ -26,7 +26,7 @@ Available `UCLASS` metadata:
 - `ContextMenuPostfix`: Postfix applied to the name of the asset.
 
 Available `UPROPERTY` metadata:
-- `ThumbnailOverride`: Only usable on UTexture2D properties. The thumbnail in the content browser will not be overridden by this texture.
+- `ThumbnailOverride`: Only usable on UTexture2D properties. The thumbnail in the content browser and context menu entry will now be overridden by this texture.
 
 This metadata can be added to any plugin without creating a reference to EA. Simply add the metadata and it’ll “just work”.
 
