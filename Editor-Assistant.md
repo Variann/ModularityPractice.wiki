@@ -17,13 +17,16 @@ To have the config discover classes, metadata can be added to the UCLASS like so
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/922f9780-c5b4-496c-807d-f90e8ed813ef)
 
-Available metadata:
+Available `UCLASS` metadata:
 
 - `ContextMenuCategory`: What category should the entry be made inside of.
 - `ContextMenuEntryName`: The name of the entry.
 - `ContentMenuPrefix`: Prefix applied to the name of the asset.
 - `ContextMenuAssetName`: Name to apply to the asset.
 - `ContextMenuPostfix`: Postfix applied to the name of the asset.
+
+Available `UPROPERTY` metadata:
+- `ThumbnailOverride`: Only usable on UTexture2D properties. The thumbnail in the content browser will not be overridden by this texture.
 
 This metadata can be added to any plugin without creating a reference to EA. Simply add the metadata and it’ll “just work”.
 
