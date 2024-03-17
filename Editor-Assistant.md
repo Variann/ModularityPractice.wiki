@@ -68,6 +68,7 @@ You can even reference .uasset files from C++ without having the variable be vis
 
 - After installing the plugin, the thumbnail might not load until the asset is opened or reloaded. You will want to make any changes to it so you get the little asterisk label and save the asset.
 - Technically not a bug, but textures can be a very low LOD when first loaded. You will want to open the texture and set the `TextureGroup` to `UI`.
+- In some scenarios after setting the texture to null, the thumbnail won't update. You will want to right click the asset -> `Asset Actions` -> Press `Clear Thumbnail`
 
 ## Editor Utility Widgets
 
