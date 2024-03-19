@@ -73,9 +73,3 @@ You can even reference .uasset files from C++ without having the variable be vis
 ## Editor Utility Widgets
 
 It is becoming quite common practice to have a main “assistant” editor utility widget. These are widgets that are created to host majority of other utility widgets. The plugin comes with a few tools that are often used for these types of tools.
-
-This includes:
-
-- Editor settings so each designer on a team can have the assistant tool behave in ways that they wish.
-- Create a list of buttons and categories them.
-- Out of the box tools that most projects will use.
