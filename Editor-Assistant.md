@@ -44,7 +44,7 @@ There are three ways to override the thumbnail:
 
 1. Use the `ThumbnailOverrides` map in the config settings.
 2. For blueprints, the system will look for any `Texture2D` variable with the name “`ThumbnailOverride`” (Advised to use soft reference). This is primarily used for Blueprint programmers.
-3. Use `Property->HasMetaData("ThumbnailOverride"))` to find the `UTexture2D` property to use for the thumbnail. (Advised to use soft reference).
+3. Use the `ThumbnailOverride` meta property specifier on a `UTexture2D` property to use for the thumbnail. (Advised to use soft reference).
 
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/462e2683-b837-4d69-9847-124e1db74a42)
 
