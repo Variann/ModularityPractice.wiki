@@ -1,3 +1,5 @@
+(This plugin is still under development)
+
 The `EditorAssistant` (EA) is a plugin that extends the editor and provides a few abstract widgets to help create editor utility widgets.
 
 This includes:
