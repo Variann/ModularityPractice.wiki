@@ -9,9 +9,7 @@ This includes:
 - Dropdown menu in the level editor toolbar for all editor utility widgets.
 - Base widgets to quickly create “Assistant” utility widgets.
 
-# Docs
-
-## Content Browser
+# Content Browser
 
 The config will automatically try to populate itself when the engine is loaded and will automatically append the name of the plugin at the beginning of the path so everything is put under the same category.
 
@@ -22,7 +20,7 @@ To have the config discover classes, metadata can be added to the UCLASS like so
 Available `UCLASS` metadata:
 
 - `ContextMenuCategory`: What category should the entry be made inside of.
-- `ContextMenuEntryName`: The name of the entry.
+- `ContextMenuEntryName`: The name of the entry. The | character can be used to create submenus, such as `Widgets|Text` will create a `Widgets` category and put the `Text` entry inside of it.
 - `ContentMenuPrefix`: Prefix applied to the name of the asset.
 - `ContextMenuAssetName`: Name to apply to the asset.
 - `ContextMenuPostfix`: Postfix applied to the name of the asset.
@@ -40,7 +38,7 @@ This is how I am simplifying a lot of my work as a developer by having this plug
 
 - This system has had the amazing benefit of helping people get used to naming schemes per project, since this system automatically fills in the prefix and postfix. People spend less time looking up a style guide to find out how to name their asset.
 
-## Thumbnail renderer
+# Thumbnail renderer
 
 There are three ways to override the thumbnail:
 
@@ -66,12 +64,12 @@ You can even reference .uasset files from C++ without having the variable be vis
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/8b567134-77e2-41ee-9589-b26f7e878de2)
 
 
-### Bugs:
+## Bugs:
 
 - After installing the plugin, the thumbnail might not load until the asset is opened or reloaded. You will want to make any changes to it so you get the little asterisk label and save the asset.
 - Technically not a bug, but textures can be a very low LOD when first loaded. You will want to open the texture and set the `TextureGroup` to `UI`.
 - In some scenarios after setting the texture to null, the thumbnail won't update. You will want to right click the asset -> `Asset Actions` -> Press `Clear Thumbnail`
 
-## Editor Utility Widgets
+# Editor Utility Widgets
 
 It is becoming quite common practice to have a main “assistant” editor utility widget. These are widgets that are created to host majority of other utility widgets. The plugin comes with a few tools that are often used for these types of tools.
