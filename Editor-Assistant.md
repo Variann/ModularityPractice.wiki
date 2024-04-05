@@ -76,3 +76,6 @@ You can even reference .uasset files from C++ without having the variable be vis
 # Editor Utility Widgets
 
 It is becoming quite common practice to have a main “assistant” editor utility widget. These are widgets that are created to host majority of other utility widgets. The plugin comes with a few tools that are often used for these types of tools.
+
+# Todo
+- Add "Template" option to the context menu entries. This would mean that whenever you make a class, it would use another class as a template to initialize any variables or functions. Essentially "duplicating" the template.
