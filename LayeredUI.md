@@ -19,7 +19,7 @@ The system uses two functions, `Add Widget To Layer` (There is also an async ver
 Widgets participating in this system can use the optional I_WidgetCommunication interface, which only has one function but can be extended.
 - `Allow Multiple Instances` can prevent a widget from being added multiple times to the screen, even on different layers.
 
-## Slots
+# Slots
 Whenever you add a widget to a layer, it will first check if a "slot" is using that tag.
 
 In this example, a Overlay has been registered for the `UI.Layer.Timeline` layer and a CommonUI stack has been registered for `UI.Layer.Settings`, which means whenever we add these two widgets, they will be added as children to those slots.
@@ -27,5 +27,8 @@ In this example, a Overlay has been registered for the `UI.Layer.Timeline` layer
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/3ff2d143-f9ef-4728-8933-eb19c0edbb62)
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/7ee60259-a5e6-4b7b-9c02-eeb2c6597ac2)
 
-## Base Classes
-- W_UI_Manager - An optional UI manager widget with a similar goal to Lyra's UI manager to simplify layering.
+# Base Classes
+- `W_UI_Manager` - An optional UI manager widget with a similar goal to Lyra's UI manager to simplify layering.
+
+# Todo
+- Improve `CommonUI` integration.
