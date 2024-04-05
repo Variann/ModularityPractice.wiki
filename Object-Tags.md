@@ -29,5 +29,8 @@ To fix this, you'll want to make a child of `UGameplayAbility` and override `Pre
 
 Though this won't handle `TagRelationship`'s, you'll have to integrate that yourself or manage the tags in a way to not include tags that might be in a complicated relationship.
 
-# Todo
-- Change `ObjectTags` array to TMap
+# Changelog
+## 1.1
+- `ObjectTags` is now a TMap instead of a TArray. Significantly improving performance in some scenarios.
+- Improved `ExternalTags` support.
+- Better `GAS` implementation.
