@@ -38,6 +38,9 @@ This is how I am simplifying a lot of my work as a developer by having this plug
 
 - This system has had the amazing benefit of helping people get used to naming schemes per project, since this system automatically fills in the prefix and postfix. People spend less time looking up a style guide to find out how to name their asset.
 
+## Bugs
+- You can't add an entry to an existing category that wasn't made by the plugin, such as the "User Interface" category, it'll just create another category with the same name. This seems to be more of a limitation of how the context menu is designed and/or the way I'm approaching it.
+
 # Thumbnail renderer
 
 There are three ways to override the thumbnail:
