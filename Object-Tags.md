@@ -17,15 +17,11 @@ You can also use `TagRelationship`'s to create tags that are incompatible with e
 # GAS integration
 The plugin already automatically adds any tags you add as a LooseGameplayTag to the target if it is an actor and has a Ability component. This way, whenever you try to activate an ability and it has a `BlockingTag` or `RequiredTags`, then it'll automatically have the tag you added to the actor through the subsystem.
 
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/77154d42-f39f-433c-bb31-f170808f0e90)
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/0c395f5b-ac62-46e1-ba9e-b1bfb0438294)
+You will want to make your own `ASC` component and override the `OnTagUpdated` function and implement this logic:
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/ebded181-7560-4e99-9941-57fb73c57d51)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/7c4d6667-2d35-4219-86f9-2c3b137c22f5)
 
-
-But it can't automatically handle it the other way around, as in when you activate/end an ability and it applies/removes a tag off of the component, you might also want it to reflect in the `ObjectTags` subsystem.
-
-To fix this, you'll want to make a child of `UGameplayAbility` and override `PreActivate` and `EndAbility` and implement this logic:
-
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/6546da7f-0e06-4e6f-94c3-28b6da939dc8)
+This setup will ensure that abilities, effects and any other components of `GAS` will update the `ObjectTags` subsystem.
 
 Though this won't handle `TagRelationship`'s, you'll have to integrate that yourself or manage the tags in a way to not include tags that might be in a complicated relationship.
 
