@@ -76,6 +76,14 @@ You can even reference .uasset files from C++ without having the variable be vis
 # Editor Utility Widgets
 
 It is becoming quite common practice to have a main “assistant” editor utility widget. These are widgets that are created to host majority of other utility widgets. The plugin comes with a few tools that are often used for these types of tools.
+- Camera controls to help align the camera on a specific axis with a selected object, similar to Blender's gizmo controls. In the future, I do want to recreate Blender's gizmo inside of the Unreal level window.
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/3753b96a-2c95-4f87-9c87-10f7e849efc0)
+
+- Collision Vision, a useful tool for hiding all actors in the level and only showing those that match a specific collision response to help optimize collision channels.
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/dd319f62-77c9-485b-a318-49bb5c26f07e)
+
 
 # Editor
 - Dropdown menu for specific maps
