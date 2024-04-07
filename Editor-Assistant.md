@@ -80,3 +80,5 @@ It is becoming quite common practice to have a main “assistant” editor utili
 # Todo
 - Add "Template" option to the context menu entries. This would mean that whenever you make a class, it would use another class as a template to initialize any variables or functions. Essentially "duplicating" the template.
 - A `Validate Asset` button in the toolbar, which would mimic the validation system used in my `Inventory Framework Plugin` asset.
+- Drop down menu for specific maps
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/f1b4fa0f-f75e-43d1-8f85-ca6b06c0e7ec)
