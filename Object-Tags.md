@@ -30,3 +30,6 @@ Though this won't handle `TagRelationship`'s, you'll have to integrate that your
 - `ObjectTags` is now a TMap instead of a TArray. Significantly improving performance in some scenarios.
 - Improved `ExternalTags` support.
 - Better `GAS` implementation.
+
+# Todo
+- Console commands to add/remove tags. This would take in a number and a string. The number representing how far a line trace should go forward to find an actor to perform the command on, and the string being the tag. If the number is 0, apply to the player controller pawn.
