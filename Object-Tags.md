@@ -33,3 +33,5 @@ Though this won't handle `TagRelationship`'s, you'll have to integrate that your
 
 # Todo
 - Console commands to add/remove tags. This would take in a number and a string. The number representing how far a line trace should go forward to find an actor to perform the command on, and the string being the tag. If the number is 0, apply to the player controller pawn.
+- Temporary tags, any tags applied can have a timer associated with it and it'll automatically remove itself.
+- Tag Values, any applied tag can get a value associated with it and the value can be updated at any time.
