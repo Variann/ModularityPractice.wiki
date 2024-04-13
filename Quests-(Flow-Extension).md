@@ -66,3 +66,6 @@ I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to
 - Custom thumbnail for quests added.
 - `FE_CommonData` has been split into two for dialogue and quests.
 - Tasks now use instanced objects for conditions and requirements
+
+# Todo
+- Convert and combine the quests array's to TMap's
