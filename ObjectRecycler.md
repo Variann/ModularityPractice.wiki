@@ -6,8 +6,8 @@ What does it do?
 
 How fast is it at recycling an object?
 - The system has been designed to scale at any number of objects. So 1 object in the pool or a thousand, it will always find an object within 1-7 microseconds. In a test of over 3000+ calls where the pool slowly scaled up from 0-200 objects, the average was 3 microseconds.
-For context, in this test the actor that was being spawned only had 1 widget component for displaying damage numbers. On average, this actor was taking 136 microseconds to spawn from scratch. Recycling it was about 45 times more efficient and this efficiency scales up the more complex the actor is.
-  * The above was just exclusive time. If we take inclusive time into account, recycling took about 10 microseconds and spawning from scratch took 266 microseconds. Not as efficient as exclusive time, but still 26.6 times faster.
+For context, in this test the actor that was being spawned only had 1 widget component for displaying damage numbers. On average, this actor was taking 136 microseconds to spawn from scratch. Recycling it was about 45 times more efficient.
+  * The above was just exclusive time. If we take inclusive time into account, recycling took about 10 microseconds and spawning from scratch took 266 microseconds. Not as efficient as exclusive time, but still 26.6 times faster, but since we are now talking about inclusive time, this scaling will drastically improve when the actor has more components and is more expensive to spawn. Recycling an actor is usually just resetting its location and some parameters.
 
 # How to use
 This is a subsystem, so no reparenting of any kind is needed. Just simply call the functions
