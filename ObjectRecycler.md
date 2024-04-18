@@ -12,3 +12,6 @@ For context, in this test the actor that was being spawned only had 1 widget com
 This is a subsystem, so no reparenting of any kind is needed. Just simply call the functions
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/cae46b8f-a671-429d-8c0b-1fde18951d33)
 
+For classes to participate, they must implement the `I_ObjectRecycling` interface, which includes these functions:
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/8edc978b-e22d-44f3-b14c-c5eee1e69f18)
+
