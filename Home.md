@@ -10,3 +10,6 @@ I have tried to follow the popular [UE5 Style Guide](https://github.com/Allar/ue
 
 # [Editor Assistant](https://github.com/Variann/ModularityPractice/wiki/Editor-Assistant)
 A plugin that is simplifying a lot of plugin development for me is `EditorAssistant`. This will automatically expose the majority of classes in most of the plugins that are meant to have plenty of children into the content browser context menu and allowing any class to have custom thumbnails. This avoids a lot of boring boilerplate code required for each plugin, and allows blueprints to be put into the content browser context menu.
+
+# Missing plugins?
+This repo also hosts documentation for my other plugins that are either under development, are privately shared, or just sold through the marketplace.
