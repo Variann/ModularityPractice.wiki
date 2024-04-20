@@ -16,3 +16,5 @@ This is a subsystem, so no reparenting of any kind is needed. Just simply call t
 For classes to participate, they must implement the `I_ObjectRecycling` interface, which includes these functions:
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/8edc978b-e22d-44f3-b14c-c5eee1e69f18)
 
+# Todo
+- Soft cap system. In some cases, an object can get hundreds of instances in only a handful of scenarios that rarely happen. If those scenarios happen, then those objects are eating up memory and/or performance while just sitting in the pool. This system would slowly release objects over time when the pool is past a specified threshold.
