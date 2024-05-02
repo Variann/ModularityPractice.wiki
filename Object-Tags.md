@@ -25,9 +25,6 @@ This setup will ensure that abilities, effects and any other components of `GAS`
 
 Though this won't handle `TagRelationship`'s, you'll have to integrate that yourself or manage the tags in a way to not include tags that might be in a complicated relationship.
 
-# Performance
-Virtually free. In a stress test of 150 actors adding or removing a random tag every 0.2 second, none of the functions show up on the profiler.
-
 # Changelog
 ## 1.1
 - `ObjectTags` is now a TMap instead of a TArray. Significantly improving performance in some scenarios.
