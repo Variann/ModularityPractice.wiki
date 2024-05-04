@@ -27,9 +27,9 @@ Though this won't handle `TagRelationship`'s, you'll have to integrate that your
 
 # Performance
 Virtually free. 
-Exclusive call average costs:
+Inclusive call average costs:
 - `GetObjectTags` - 12k calls, average time: 1.6 nanoseconds
-- `AddTagToObject` - 9k calls, average time: 0.6 nanoseconds
+- `AddTagToObject` - 9k calls, average time: 1.7 nanoseconds
 - `RemoveTagsFromObject` - 9k calls, average time: 0.5 nanoseconds
 
 # Changelog
