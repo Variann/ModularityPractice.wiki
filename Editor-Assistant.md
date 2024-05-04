@@ -34,12 +34,13 @@ This is how I am simplifying a lot of my work as a developer by having this plug
 
 * All classes using the metadata method will also be sorted automatically inside another entry inside of the category you’ve designated it to, labeled with the name of the plugin the class is from.
 
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/e8ef4cfe-3fce-4abe-8c04-00633ea02188)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/255fe1a5-1a25-4265-a386-ac9d5a419257)
 
 - This system has had the amazing benefit of helping people get used to naming schemes per project, since this system automatically fills in the prefix and postfix. People spend less time looking up a style guide to find out how to name their asset.
 
 ## Bugs
 - You can't add an entry to an existing category that wasn't made by the plugin, such as the "User Interface" category, it'll just create another category with the same name. This seems to be more of a limitation of how the context menu is designed and/or the way I'm approaching it.
+- Not a bug, but can be interpreted as one: Many factories are not coded correctly so that you can feed it a child class of the class the factory supports. This means if you wanted to create a child of a class that uses a special factory, most of the factories in most plugins and code base don't actually use the `Class` parameter in the `FactoryCreateNew` function. Meaning it is impossible to re-use the majority of factories to create children. The `ControlRigBlueprintFactory` is one example. Because of this, all assets use either the default data asset factory or the default blueprint factory and some assets might not receive the custom editors or tools that were made for them through the custom factory they were designed for. As far as I can tell, there's no way around this, or a catch-all solution since everyone creates their factories in their own ways. Because of this, I won't be supporting custom factories.
 
 # Thumbnail renderer
 
