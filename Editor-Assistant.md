@@ -9,6 +9,10 @@ This includes:
 - Dropdown menu in the level editor toolbar for all editor utility widgets.
 - Base widgets to quickly create “Assistant” utility widgets.
 
+# Credits:
+- Thanks to MKLabs for some of the code I'm using for the content browser extension.
+- Thanks to Erlite from the Unreal Engine discord for helping me with some of the thumbnail property code.
+
 # Content Browser
 
 The config will automatically try to populate itself when the engine is loaded and will automatically append the name of the plugin at the beginning of the path so everything is put under the same category.
