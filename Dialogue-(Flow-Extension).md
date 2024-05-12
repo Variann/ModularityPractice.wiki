@@ -22,3 +22,6 @@ Here is a much more complex implementation with some things customized. I have a
 # Change log
 ## 1.1
 Added `EditorAssistant` support.
+
+# Todo
+- Option `GUID` should be more descriptive about where the option can be found in the project. For example; FG_Tutorial-CharacterName-OptionText-NodeGUID
