@@ -18,8 +18,6 @@ The quest system has the following requirements:
 * The task to complete the quest
   * Some tasks can be optional. Technically all tasks can be optional, it is up to your system to call "Complete Quest" if you make every task optional.
   * Tasks can be failed.
-  * Tasks can be dynamically added or removed from a quest.
-    * It's not suggested to add tasks to a quest, as that complicates the design process. You should instead create all the tasks inside the quest, but have them be disabled or hidden in some way until you want to "add" them to the quest.
   * Tasks can be reset and repeated.
   * Tasks can have a time limit.
 
@@ -43,7 +41,7 @@ It's now up to your code to retrieve the actor or controller to use the interfac
 The `StartQuest` node will display the title and all tasks and required progress from the quest asset. There are other nodes that will progress, listen to, or retrieve the current state of a quest or task.
 
 # Base Classes
-- `QuestSubSystem` - Game instance subsystem that handles and stores all quests.
+- `QuestSubSystem` - Game instance subsystem that handles and stores all quests. Majority of the functions you will be calling can be found in this class.
 - `DA_Quest` - The asset that defines your quest and its tasks, requirements, fail conditions, rewards and other data.
 - `FN_AddTaskToQuest` - Not recommended to use, your quests should not have dynamic tasks as it just complicates QA.
 - `FN_ListenToTask` - Listens to a quest tasks progress.
@@ -59,6 +57,11 @@ I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to
 - The `StartQuest` node might cause crashes when in standalone mode. This crash does not happen in packaged builds.
 
 # Change log
+## 1.2
+- Quests are now stored in a `TMap`
+- Removed support for dynamic tasks. This was just complicating QA.
+- All the subsystem functions are now static.
+
 ## 1.1
 - Quest component changed to subsystem.
 - Added Vislog support.
@@ -66,6 +69,3 @@ I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to
 - Custom thumbnail for quests added.
 - `FE_CommonData` has been split into two for dialogue and quests.
 - Tasks now use instanced objects for conditions and requirements
-
-# Todo
-- Convert and combine the quests array's to TMap's
