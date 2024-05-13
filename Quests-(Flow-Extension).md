@@ -5,15 +5,13 @@ The quest system has the following requirements:
 1. Serialization
 2. Reusable components to create complex and consistent game behavior.
 3. Multi-world travel with no data loss.
-4. Dynamic quests and tasks.
+4. Simple to use and easy to follow design process.
 
  The components that build a quest are the following:
 
 * The quest itself
   * Quests can be failed.
   * Quests can have requirements.
-  * Quests can be repeated.
-  * Quests can have a time limit.
   * Quests do not have rewards. Rewards should be selected/granted through UI and other Flow nodes that can easily be connected to the `Completed` pin on the quest node.
 
 * The task to complete the quest
@@ -59,6 +57,7 @@ I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to
 - Quests are now stored in a `TMap`
 - Removed support for dynamic tasks. This was just complicating QA.
 - All the subsystem functions are now static.
+- Rewards have been removed, should be handled through UI and/or flow nodes.
 
 ## 1.1
 - Quest component changed to subsystem.
