@@ -14,12 +14,12 @@ The quest system has the following requirements:
   * Quests can have requirements.
   * Quests can be repeated.
   * Quests can have a time limit.
+  * Quests do not have rewards. Rewards should be selected/granted through UI and other Flow nodes that can easily be connected to the `Completed` pin on the quest node.
 
 * The task to complete the quest
   * Some tasks can be optional. Technically all tasks can be optional, it is up to your system to call "Complete Quest" if you make every task optional.
   * Tasks can be failed.
-  * Tasks can be reset and repeated.
-  * Tasks can have a time limit.
+  * Tasks can use instanced objects for their requirements and fail conditions.
 
 * The subsystem
   * All functions and data is designed to live inside the quest subsystem.
@@ -28,8 +28,6 @@ The quest system has the following requirements:
   * Quests and tasks are meant to be designed inside of the quest node, then if you need to listen or progress a task, you use the appropriate nodes. You can look inside these nodes to see how they interact with the quest system.
 
 * (Optional) Link the quest to a quest chain. (This feature is not yet implemented)
-* (Optional) A reward to grant to the player.
-  * Rewards can be dynamically added or removed.
 
 It's now up to your code to retrieve the actor or controller to use the interface function. From there, you can start using the component.
 
