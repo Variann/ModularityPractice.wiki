@@ -6,7 +6,7 @@ This includes:
 
 - Adding custom entries to the content browser context menu without touching C++. Can also have plugins auto populate this without referencing the plugin by just using custom metadata.
 - Override the thumbnail of assets in the content browser.
-- Dropdown menu in the level editor toolbar for all editor utility widgets.
+- Dropdown menu in the level editor toolbar for specified maps and editor utility widgets.
 - Base widgets to quickly create “Assistant” utility widgets.
 
 # Credits:
