@@ -93,7 +93,12 @@ It is becoming quite common practice to have a main “assistant” editor utili
 # Editor
 - Dropdown menu for specific maps
 
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/a037c9df-e835-4c80-9845-60699fe8aecf)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/da4cd888-36a9-458c-a4d3-720397c19fb8)
+
+- Dropdown menu for specific editor utility widgets
+
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/bbc5163c-998c-4ab9-bf5f-0204d64d2790)
+
 
 
 # Todo
