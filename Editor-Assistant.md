@@ -100,3 +100,4 @@ It is becoming quite common practice to have a main “assistant” editor utili
 - Add "Template" option to the context menu entries. This would mean that whenever you make a class, it would use another class as a template to initialize any variables or functions. Essentially "duplicating" the template.
 - A `Validate Asset` button in the toolbar, which would mimic the validation system used in my `Inventory Framework Plugin` asset.
 - Sort context menu options alphabetically
+- Open/toggle Editor Utility Widgets via keybinds.
