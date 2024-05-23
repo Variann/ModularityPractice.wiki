@@ -6,8 +6,14 @@ The quest system has the following requirements:
 2. Reusable components to create complex and consistent game behavior.
 3. Multi-world travel with no data loss.
 4. Simple to use and easy to follow design process.
+5. Even though I don't plan on having thousands of quests, it has been designed with such an extreme case in mind.
+6. Majority of the system runs on soft references, quests can be 
 
  The components that build a quest are the following:
+
+* The subsystem
+  * All functions and data is designed to live inside the quest subsystem.
+  * All functions are static to have cleaner code.
 
 * The quest itself
   * Quests can be failed.
@@ -19,27 +25,24 @@ The quest system has the following requirements:
   * Tasks can be failed.
   * Tasks can use instanced objects for their requirements and fail conditions.
 
-* The subsystem
-  * All functions and data is designed to live inside the quest subsystem.
-
 * Flow nodes
   * Quests and tasks are meant to be designed inside of the quest node, then if you need to listen or progress a task, you use the appropriate nodes. You can look inside these nodes to see how they interact with the quest system.
 
-* (Optional) Link the quest to a quest chain. (This feature is not yet implemented)
-
-It's now up to your code to retrieve the actor or controller to use the interface function. From there, you can start using the component.
+* (Optional) Link the quest to a quest chain.
+  * Chains have "stages", where each stage requires the stages before it to be completed before you can move onto the next stage.
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/bb6f62aa-aa6a-493c-9847-f50923333434)
 
 # Flow interaction
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/cedcfa3b-1fd1-4354-a043-6230710cb6c3)
+The quest node will display the quest title, text, tasks and their required progress, and any chains the quest is a part of.
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/cb9481bb-7005-466b-bef0-7bfe9334941e)
+
+There are other nodes that will progress, listen to, or retrieve the current state of a quest or task.
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/a0c26f72-030a-451d-883c-e764bebdf1d5)
 
-
-The `StartQuest` node will display the title and all tasks and required progress from the quest asset. There are other nodes that will progress, listen to, or retrieve the current state of a quest or task.
 
 # Base Classes
 - `QuestSubSystem` - Game instance subsystem that handles and stores all quests. Majority of the functions you will be calling can be found in this class.
 - `DA_Quest` - The asset that defines your quest and its tasks, requirements, fail conditions, rewards and other data.
-- `FN_AddTaskToQuest` - Not recommended to use, your quests should not have dynamic tasks as it just complicates QA.
 - `FN_ListenToTask` - Listens to a quest tasks progress.
 - `FN_ProgressTask` - Progresses a task by a set amount.
 - `FN_Quest` - The quest node. This is customized to show the quest title and its tasks inside the node.
@@ -48,6 +51,9 @@ The `StartQuest` node will display the title and all tasks and required progress
 
 # ImGui
 I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to the front wiki page for how to activate the debuggers.
+
+# Console Commands
+You can use the `SetQuestState` to forcibly set the state of a quest, which greatly helps game testers jump to certain parts of the game. The ImGui debugger is much more efficient at this.
 
 # Known bugs:
 - The `StartQuest` node might cause crashes when in standalone mode. This crash does not happen in packaged builds.
