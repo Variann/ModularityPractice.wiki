@@ -59,6 +59,14 @@ There are other nodes that will progress, listen to, or retrieve the current sta
 - The `StartQuest` node might cause crashes when in standalone mode. This crash does not happen in packaged builds.
 
 # Change log
+## 1.3
+- Added console command for forcefully setting a quest state.
+- Added quest chains.
+- Quest node now displays any quest chains its related to at the bottom.
+- Quest node will now update when the data asset has any property changed.
+- ImGui debugger revamped.
+- Added a `EditorScriptingTools` widget to modify the quest data asset in the Quest node's details panel.
+
 ## 1.2
 - Quests are now stored in a `TMap`
 - Removed support for dynamic tasks. This was just complicating QA.
