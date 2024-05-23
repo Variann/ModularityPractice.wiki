@@ -64,7 +64,7 @@ There are other nodes that will progress, listen to, or retrieve the current sta
 - Added quest chains.
 - Quest node now displays any quest chains its related to at the bottom.
 - Quest node will now update when the data asset has any property changed.
-- ImGui debugger revamped.
+- `ImGui` debugger revamped.
 - Added a `EditorScriptingTools` widget to modify the quest data asset in the Quest node's details panel.
 
 ## 1.2
