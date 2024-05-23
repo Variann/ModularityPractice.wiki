@@ -30,6 +30,7 @@ The quest system has the following requirements:
 
 * (Optional) Link the quest to a quest chain.
   * Chains have "stages", where each stage requires the stages before it to be completed before you can move onto the next stage.
+
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/bb6f62aa-aa6a-493c-9847-f50923333434)
 
 # Flow interaction
