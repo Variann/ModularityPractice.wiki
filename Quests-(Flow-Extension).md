@@ -7,7 +7,7 @@ The quest system has the following requirements:
 3. Multi-world travel with no data loss.
 4. Simple to use and easy to follow design process.
 5. Even though I don't plan on having thousands of quests, it has been designed with such an extreme case in mind.
-6. Majority of the system runs on soft references, quests can be 
+6. Majority of the system runs on soft references, quests can be progressed and so forth without ever loading the quest data assets.
 
  The components that build a quest are the following:
 
