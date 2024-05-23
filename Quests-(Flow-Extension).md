@@ -44,6 +44,7 @@ There are other nodes that will progress, listen to, or retrieve the current sta
 # Base Classes
 - `QuestSubSystem` - Game instance subsystem that handles and stores all quests. Majority of the functions you will be calling can be found in this class.
 - `DA_Quest` - The asset that defines your quest and its tasks, requirements, fail conditions, rewards and other data.
+- `DA_QuestChain` - The asset that defines a chain of quests and their stages.
 - `FN_ListenToTask` - Listens to a quest tasks progress.
 - `FN_ProgressTask` - Progresses a task by a set amount.
 - `FN_Quest` - The quest node. This is customized to show the quest title and its tasks inside the node.
