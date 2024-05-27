@@ -80,3 +80,7 @@ There are other nodes that will progress, listen to, or retrieve the current sta
 - Custom thumbnail for quests added.
 - `FE_CommonData` has been split into two for dialogue and quests.
 - Tasks now use instanced objects for conditions and requirements
+
+# Recommended design pattern
+- All quests should ideally be inside the players root flow, preferably as a sub graph. This is to simplify serialization and restoring the graphs. Since the subsystem stores all the data, you only need to worry about placing checkpoints in the correct locations to restore the graphs to the correct state.
+- It is advised to keep quests either in their own graph, or a set of quests (within the same quest chain, or if this group of quests are highly related to one another) in their own graph. For example, the tutorial might be a series of quests. If it's a quest chain, then they should be in a shared graph. If you aren't using a tutorial quest chain, then this is an example of a group of quests being relatable enough that they deserve to be in a shared graph. If you are using the quest chain system, then its rare that a set of quests are relatable enough that they deserve to be in the same graph, AND are not part of the same quest chain.
