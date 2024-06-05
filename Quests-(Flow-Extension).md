@@ -53,7 +53,7 @@ There are other nodes that will progress, listen to, or retrieve the current sta
 
 # Dev tools
 * I've made a ImGui debugger using my fork of the ImGuiBlueprint project. Refer to the front wiki page for how to activate the debuggers.
-* You can use the `SetQuestState` to forcibly set the state of a quest, which greatly helps game testers jump to certain parts of the game. The ImGui debugger is much more efficient at this.
+* You can use the `SetQuestState` console command to forcibly set the state of a quest, which greatly helps game testers jump to certain parts of the game. The ImGui debugger is much more efficient at this.
 
 # Known bugs:
 - The `StartQuest` node might cause crashes when in standalone mode. This crash does not happen in packaged builds.
