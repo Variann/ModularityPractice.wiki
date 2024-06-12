@@ -32,3 +32,4 @@ In this example, a Overlay has been registered for the `UI.Layer.Timeline` layer
 
 # Todo
 - Improve `CommonUI` integration.
+- Add Modular Game Feature support, add any widget to any slot when that slot is registered
