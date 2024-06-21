@@ -43,3 +43,4 @@ Inclusive call average costs:
 - Temporary tags, any tags applied can have a timer associated with it and it'll automatically remove itself.
 - Tag Values, any applied tag can get a value associated with it and the value can be updated at any time.
 - Extract tag relationship into its own system so it can be used with any tags container. This will greatly improve GAS support.
+- Better cross-world support. Right now, it's bound to the level and some objects aren't bound to the level, so their tags are getting removed.
