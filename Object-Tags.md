@@ -15,11 +15,12 @@ You can also use `TagRelationship`'s to create tags that are incompatible with e
 - O_TagRelationship - Relationship class to associate a relationship between a tag and other tags.
 
 # GAS integration
-The plugin already automatically adds any tags you add as a LooseGameplayTag to the target if it is an actor and has a Ability component. This way, whenever you try to activate an ability and it has a `BlockingTag` or `RequiredTags`, then it'll automatically have the tag you added to the actor through the subsystem.
+The plugin already automatically adds any tags you add as a LooseGameplayTag to the target if it is an actor and has a Ability component, but not the other way around. This way, whenever you try to activate an ability and it has a `BlockingTag` or `RequiredTags`, then it'll automatically have the tag you added to the actor through the subsystem.
 
-You will want to make your own `ASC` component and override the `OnTagUpdated` function and implement this logic:
+To have the subsystem pick up any tags that GAS applies, you will want to make your own `ASC` component and override the `OnTagUpdated` function and implement this logic:
+
 ![image](https://github.com/Variann/ModularityPractice/assets/6917153/ebded181-7560-4e99-9941-57fb73c57d51)
-![image](https://github.com/Variann/ModularityPractice/assets/6917153/7c4d6667-2d35-4219-86f9-2c3b137c22f5)
+![image](https://github.com/Variann/ModularityPractice/assets/6917153/b4251317-c7df-4b67-b2f1-2f2e87442dc7)
 
 This setup will ensure that abilities, effects and any other components of `GAS` will update the `ObjectTags` subsystem.
 
