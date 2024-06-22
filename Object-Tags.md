@@ -33,6 +33,13 @@ Inclusive call average costs:
 - `RemoveTagsFromObject` - 9k calls, average time: 0.5 microseconds
 
 # Changelog
+## 1.2
+- Tags can now be applied temporarily with a set timer.
+- Tags can now have values associated with them.
+- Subsystem is no longer level bound, meaning it can keep track of tags for objects that aren't destroyed when a new level is loaded, such as the game instance.
+- Added helper functions for evaluating tag relationships
+- Added ImGui debugger
+
 ## 1.1
 - `ObjectTags` is now a TMap instead of a TArray. Significantly improving performance in some scenarios.
 - Improved `ExternalTags` support.
@@ -40,7 +47,3 @@ Inclusive call average costs:
 
 # Todo
 - Console commands to add/remove tags. This would take in a number and a string. The number representing how far a line trace should go forward to find an actor to perform the command on, and the string being the tag. If the number is 0, apply to the player controller pawn.
-- Temporary tags, any tags applied can have a timer associated with it and it'll automatically remove itself.
-- Tag Values, any applied tag can get a value associated with it and the value can be updated at any time.
-- Extract tag relationship into its own system so it can be used with any tags container. This will greatly improve GAS support.
-- Better cross-world support. Right now, it's bound to the level and some objects aren't bound to the level, so their tags are getting removed.
