@@ -48,3 +48,5 @@ Inclusive call average costs:
 
 # Todo
 - Console commands to add/remove tags. This would take in a number and a string. The number representing how far a line trace should go forward to find an actor to perform the command on, and the string being the tag. If the number is 0, apply to the player controller pawn.
+- On-screen debugger overlay to display the tags of an actor in the level.
+- State tree tasks and conditions.
