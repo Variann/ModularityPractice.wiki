@@ -1,3 +1,7 @@
+***
+**This plugin is no longer maintained, I have replaced it with a Mass system**
+***
+
 This plugin shares a lot of similar concepts and terminology as the Significance Manager plugin, but takes some different approaches to the same ideas.
 
 # What is it?
