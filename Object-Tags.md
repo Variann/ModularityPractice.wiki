@@ -27,8 +27,8 @@ This setup will ensure that abilities, effects and any other components of `GAS`
 Though this won't handle `TagRelationship`'s, you'll have to integrate that yourself or manage the tags in a way to not include tags that might be in a complicated relationship.
 
 # Console commands
-- `AddTag` and `AddTagToPlayer : Adds a tag to the actor in front of the camera or the player. This accepts 2 optional floats. A value to assign to the tag, and a duration.
-- `RemoveTag` and `RemoveTagFromPlayer : Remove a tag from the actor in front of the camera or the player.
+- `AddTag` and `AddTagToPlayer` : Adds a tag to the actor in front of the camera or the player. This accepts 2 optional floats. A value to assign to the tag, and a duration.
+- `RemoveTag` and `RemoveTagFromPlayer` : Remove a tag from the actor in front of the camera or the player.
 - `ToggleViewActorTags` : Toggle drawing text over all actors in the level with their tags.
 
 # Performance
