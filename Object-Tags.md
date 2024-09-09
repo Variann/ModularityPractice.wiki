@@ -26,6 +26,11 @@ This setup will ensure that abilities, effects and any other components of `GAS`
 
 Though this won't handle `TagRelationship`'s, you'll have to integrate that yourself or manage the tags in a way to not include tags that might be in a complicated relationship.
 
+# Console commands
+- `AddTag` and `AddTagToPlayer : Adds a tag to the actor in front of the camera or the player. This accepts 2 optional floats. A value to assign to the tag, and a duration.
+- `RemoveTag` and `RemoveTagFromPlayer : Remove a tag from the actor in front of the camera or the player.
+- `ToggleViewActorTags` : Toggle drawing text over all actors in the level with their tags.
+
 # Performance
 Virtually free. 
 Inclusive call average costs:
@@ -34,6 +39,13 @@ Inclusive call average costs:
 - `RemoveTagsFromObject` - 9k calls, average time: 0.5 microseconds
 
 # Changelog
+## 1.3
+- Added console commands to add/remove tags
+- On-Screen debugger overlay to display the tags of an actor over them
+- State tree tasks and conditions
+- Vislogger support
+- Actor component to add default tags to placed actors in a level
+
 ## 1.2
 - Tags can now be applied temporarily with a set timer.
 - Tags can now have values associated with them.
@@ -45,9 +57,3 @@ Inclusive call average costs:
 - `ObjectTags` is now a TMap instead of a TArray. Significantly improving performance in some scenarios.
 - Improved `ExternalTags` support.
 - Better `GAS` implementation.
-
-# Todo
-- Console commands to add/remove tags. This would take in a number and a string. The number representing how far a line trace should go forward to find an actor to perform the command on, and the string being the tag. If the number is 0, apply to the player controller pawn.
-- On-screen debugger overlay to display the tags of an actor in the level.
-- State tree tasks and conditions.
-- VisLogger support
