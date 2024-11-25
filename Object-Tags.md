@@ -1,3 +1,8 @@
+Documentation has been moved:
+https://varian.gitbook.io/varian-docs/object-tags
+***
+
+
 A simple subsystem that allows you to add a tag to any object. This includes actors, widgets, everything that derives from `UObject` can have a tag!
 
 You can add/remove tags through the regular `AddTagsToObject` or `RemoveTagsFromObject` function. 
