@@ -1,3 +1,8 @@
+Documentation has been moved:
+https://varian.gitbook.io/varian-docs/object-recycler
+***
+
+
 A system for recycling spawned objects to improve performance.
 This type of system is very popular among open world games, games with lots of objects, or games with very tight performance requirements.
 
