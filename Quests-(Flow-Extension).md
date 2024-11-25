@@ -1,3 +1,7 @@
+Documentation has been moved:
+https://varian.gitbook.io/varian-docs/flow-extension
+***
+
 # Design parameters
 The quest system is a game instance subsystem, meant to be interacted with from anywhere, but primarily inside a Flow graph.
 
